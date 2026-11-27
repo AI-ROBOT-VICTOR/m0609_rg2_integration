@@ -1,0 +1,34 @@
+build/
+install/
+log/
+.claude/
+AGENTS.md
+CLAUDE.md
+BRIEF.md
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+memory/
+docs/
+tasks/
+
+# Dataset and Models
+data/
+datasets/
+models/
+*.hdf5
+*.parquet
+.env
+.env.local
+.env.example
+
+# AI 세션 / 플래닝 산출물
+docs/harness-tests.md
+
+# 외부 패키지 (별도 클론 필요)
+src/doosan-robot2/
+src/onrobot-ros2/
+
+# 전달용 예제 패키지 (대외비)
+src/cobot1/
+src/cobot2_ws/
